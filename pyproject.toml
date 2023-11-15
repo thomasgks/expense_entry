@@ -3,7 +3,7 @@ name = "expense_entry"
 authors = [
     { name = "printechs", email = "sakeer@printechs.com"}
 ]
-description = "Expense Entry "
+description = "Expense Entry"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

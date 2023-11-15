@@ -1,6 +1,6 @@
 ## Expense Entry
 
-Expense Entry 
+Expense Entry
 
 #### License
 
