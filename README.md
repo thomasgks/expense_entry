@@ -1,6 +1,6 @@
 ## Expense Entry
 
-Samak Souq Expense Entry
+Expense Entry 
 
 #### License
 
