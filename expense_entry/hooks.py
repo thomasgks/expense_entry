@@ -1,8 +1,8 @@
 app_name = "expense_entry"
 app_title = "Expense Entry"
-app_publisher = "printechs"
+app_publisher = "Printechs"
 app_description = "Expense Entry"
-app_email = "sakeer@printechs.com"
+app_email = "thomas@printechs.com"
 app_license = "mit"
 # required_apps = []
 

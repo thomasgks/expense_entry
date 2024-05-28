@@ -1,7 +1,7 @@
 [project]
 name = "expense_entry"
 authors = [
-    { name = "printechs", email = "sakeer@printechs.com"}
+    { name = "Printechs", email = "thomas@printechs.com"}
 ]
 description = "Expense Entry"
 requires-python = ">=3.10"
