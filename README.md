@@ -4,4 +4,4 @@ Expense Entry
 
 #### License
 
-mit
+mit# expense_entry
